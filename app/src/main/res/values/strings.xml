@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Kanglei CallGuard</string>
+    <string name="dialer_activity_label">CallGuard Phone</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_dialer">Dialer</string>
+    <string name="nav_blocked">Blocked</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+
+    <string name="status_active_title">Assistant Active</string>
+    <string name="status_active_subtitle">Screening unlisted calls politely</string>
+    <string name="status_inactive_title">Assistant Inactive</string>
+    <string name="status_inactive_subtitle">All calls pass through directly</string>
+
+    <string name="action_screen_unlisted">Screen Unlisted Call</string>
+    <string name="action_screen_unlisted_sub">Test live AI voice screening &amp; popup</string>
+    <string name="action_connect">Connect Call</string>
+    <string name="action_decline_block">Decline &amp; Block</string>
+    <string name="action_unblock">Unblock Number</string>
+    <string name="action_block_number">Block Number</string>
+    <string name="action_replay_voice">Replay Voice Brief</string>
+    <string name="action_end_call">End Call</string>
+    <string name="action_back">Go back</string>
+    <string name="action_close">Close</string>
+
+    <string name="default_owner_name">Alex</string>
+    <string name="default_greeting">Hello, I am %1$s\'s personal assistant. They are busy right now—how may I help you? Please tell me who is calling and the reason for your call. If it is urgent, I will connect you right away.</string>
+    <string name="default_callback_reply">Thank you for letting me know. They are unavailable at the moment, so please try calling back again later. Goodbye.</string>
+
+    <string name="notification_channel_id">callguard_screening</string>
+    <string name="notification_channel_name">Call Screening Alerts</string>
+    <string name="notification_channel_desc">Alerts when CallGuard intercepts an unlisted incoming call</string>
+    <string name="notification_incoming_title">Screening unlisted call</string>
+    <string name="notification_blocked_title">Blocked call silenced</string>
+    <string name="notification_action_open">Open Screening</string>
+    <string name="notification_action_block">Block Number</string>
+
+    <string name="empty_blocked_title">No blocked numbers yet</string>
+    <string name="empty_blocked_desc">Declined unlisted callers are automatically added here with their full screening reason and transcript.</string>
+    <string name="empty_logs_title">No screened calls yet</string>
+    <string name="empty_logs_desc">Toggle the assistant Active or tap Screen Unlisted Call to see how your concierge handles unknown callers.</string>
+</resources>

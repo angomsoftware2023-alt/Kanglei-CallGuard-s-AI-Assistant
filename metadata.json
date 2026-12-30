@@ -1,0 +1,6 @@
+{
+  "name": "Kanglei CallGuard",
+  "description": "AI-powered call screening assistant by Tiny Tots Harmony that screens unlisted calls with polite voice conversations, announces spoken decision popups (Connect or Decline & Block), tracks blocked call history and transcripts, and offers an Active/Inactive toggle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
